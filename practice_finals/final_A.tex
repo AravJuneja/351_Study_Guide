@@ -1,0 +1,69 @@
+\input{preamble}
+\begin{document}
+\cover{A}
+\textbf{Multiple-choice problems} (4 points each)
+
+\medskip
+\textbf{Problem 1.} Let $T(n) = 9T(n/3) + n^2$ and $T(1) = 1$. Then $T(n)$ is\\
+a) $\Theta(n^2)$ \quad b) $\Theta(n^2\log n)$ \quad c) $\Theta(n^3)$ \quad d) $\Theta(n\log n)$ \quad e) None of the above
+
+\medskip
+\textbf{Problem 2.} The worst-case number of comparisons made by quicksort on $n$ elements is\\
+a) $\Theta(n)$ \quad b) $\Theta(n\log n)$ \quad c) $\Theta(n^2)$ \quad d) $\Theta(\log n)$ \quad e) None of the above
+
+\medskip
+\textbf{Problem 3.} Which of the following problems is \emph{not} known to be NP-complete?\\
+a) 3-SAT \quad b) Clique \quad c) Vertex Cover \quad d) 2-SAT \quad e) Hamiltonian Cycle
+
+\medskip
+\textbf{Problem 4.} A hash table with chaining stores $n$ keys in $m$ slots using a universal hash function. The average time of a search is\\
+a) $O(1)$ \quad b) $O(1 + n/m)$ \quad c) $O(n)$ \quad d) $O(\log n)$ \quad e) $O(m)$
+
+\medskip
+\textbf{Problem 5.} The sum of the degrees of all vertices of a tree with $n$ vertices is\\
+a) $n$ \quad b) $n-1$ \quad c) $2n-2$ \quad d) $2n$ \quad e) $n(n-1)/2$
+
+\medskip
+\textbf{Problem 6.} Two fair dice are rolled. Given that the first die shows 3, the probability that the sum is 7 is\\
+a) $1/36$ \quad b) $1/6$ \quad c) $1/12$ \quad d) $1/3$ \quad e) $1/2$
+\newpage
+
+\textbf{Problem 7.} (16 points) Consider the following functions:\\[4pt]
+(func 0) $\log(n^3)$ \qquad (func 1) $n/\log n$ \qquad (func 2) $n^3 2^n$\\
+(func 3) $\sum_{i=1}^{n} i^2$ \qquad (func 4) $(\log n)^{20}$ \qquad (func 5) $n^3$
+
+\medskip
+Complete the table below. For each entry in row \emph{func i} and column \emph{func j}, write exactly one of $O$, $\Omega$, or $\Theta$ to indicate the strongest asymptotic relation of the form \emph{func i} $= O/\Omega/\Theta$(\emph{func j}). Choose $\Theta$ whenever both $O$ and $\Omega$ hold. No proofs are required.
+\gtable
+\newpage
+
+\textbf{Problem 8.} (12 points) An undirected weighted graph has vertices $M, D, K, W, B, H$ and the following edges (endpoints: weight):
+
+\medskip
+\begin{tabular}{llllll}
+$M$--$K$: 4 & $M$--$D$: 1 & $D$--$K$: 2 & $D$--$W$: 7 & $K$--$W$: 3 & $K$--$B$: 6\\
+$W$--$B$: 2 & $W$--$H$: 5 & $B$--$H$: 1 & $D$--$H$: 9 & $M$--$W$: 5 & $K$--$H$: 8
+\end{tabular}
+
+\medskip
+(a) Run Dijkstra's algorithm from $M$. Write the vertices in the order they are marked and the final shortest-path distance of each vertex.
+\work[3.2in]
+(b) Run Prim's algorithm from $H$. Write the vertices in the order they are added and the total weight of the tree.
+\work[3in]
+\newpage
+
+\textbf{Problem 9.} (14 points) A rod of length $n$ (an integer) can be cut into pieces of integer lengths. A piece of length $i$ sells for $p_i$ dollars. Design an $O(n^2)$-time algorithm that finds the maximum total revenue from cutting and selling the rod. Then run it for $n = 6$ with prices $p_1, \ldots, p_6 = 2, 5, 8, 9, 13, 15$.
+\work[8in]
+\newpage
+
+\textbf{Problem 10.} (12 points) An array $A[0..n-1]$ of distinct integers has a \emph{local minimum} at index $i$ if $A[i]$ is smaller than each of its neighbors that exist ($A[i-1]$ and $A[i+1]$). Design an $O(\log n)$-time algorithm that finds a local minimum.
+\work[8in]
+\newpage
+
+\textbf{Problem 11.} (12 points) Given a directed acyclic graph $G = (V, E)$ with (possibly negative) edge weights and a vertex $s$, design an $O(|V| + |E|)$-time algorithm that finds the length of the \emph{longest} path from $s$ to every vertex.
+\work[8in]
+\newpage
+
+\textbf{Problem 12.} (10 points) \textsc{Independent Set}: given an undirected graph $G$ and an integer $k$, does $G$ contain an independent set of size at least $k$? Prove that \textsc{Independent Set} is NP-complete.
+\work[8in]
+\end{document}

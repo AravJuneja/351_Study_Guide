@@ -1,0 +1,25 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb,array}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\work}[1][3in]{\par\vspace*{#1}}
+\newcommand{\gtable}{%
+\renewcommand{\arraystretch}{2.4}%
+\begin{center}\begin{tabular}{|c|*{6}{>{\centering\arraybackslash}p{1.7cm}|}}\hline
+ & \emph{func} 0 & \emph{func} 1 & \emph{func} 2 & \emph{func} 3 & \emph{func} 4 & \emph{func} 5\\\hline
+\emph{func} 0 & & & & & & \\\hline
+\emph{func} 1 & & & & & & \\\hline
+\emph{func} 2 & & & & & & \\\hline
+\emph{func} 3 & & & & & & \\\hline
+\emph{func} 4 & & & & & & \\\hline
+\emph{func} 5 & & & & & & \\\hline
+\end{tabular}\end{center}\renewcommand{\arraystretch}{1}}
+\newcommand{\cover}[2][120]{%
+\begin{center}{\Large\textbf{CMSC 351: Practice Final #2}}\\[4pt]Fall 2026 \quad·\quad Time: #1 mins \quad·\quad 100 points\end{center}
+\hrule\medskip
+\begin{itemize}
+\item Write your answers with enough detail about your approach and concepts used, so that the grader will be able to understand it easily. You should PROVE the correctness of your algorithms either directly or by referring to a proof in the book.
+\item Multiple-choice problems: circle the best choice.
+\item Practice exam written in the style of the Fall 2026 midterm; not an official exam.
+\end{itemize}\medskip\hrule\medskip}

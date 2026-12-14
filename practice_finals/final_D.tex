@@ -1,0 +1,86 @@
+\input{preamble}
+\begin{document}
+\cover[150]{D}
+\textbf{Multiple-choice problems} (3 points each)
+
+\medskip
+\textbf{Problem 1.} Let $T(n) = T(n-1) + n$ and $T(0) = 1$. Then $T(n)$ is\\
+a) $\Theta(n)$ \quad b) $\Theta(n\log n)$ \quad c) $\Theta(n^2)$ \quad d) $\Theta(2^n)$ \quad e) None of the above
+
+\medskip
+\textbf{Problem 2.} Let $T(n) = T(n/2) + 1$ and $T(1) = 1$. Then $T(n)$ is\\
+a) $\Theta(1)$ \quad b) $\Theta(\log n)$ \quad c) $\Theta(n)$ \quad d) $\Theta(n\log n)$ \quad e) None of the above
+
+\medskip
+\textbf{Problem 3.} Horner's rule evaluates a polynomial of degree $n$ using\\
+a) $n$ multiplications \quad b) $2n$ multiplications \quad c) $n(n+1)/2$ multiplications \quad d) $\log n$ multiplications \quad e) $n^2$ multiplications
+
+\medskip
+\textbf{Problem 4.} Bucket sort on $n$ integers in the range $1..m$ takes\\
+a) $O(n)$ \quad b) $O(m)$ \quad c) $O(n + m)$ \quad d) $O(n\log n)$ \quad e) $O(nm)$
+
+\medskip
+\textbf{Problem 5.} The expected running time of the randomized selection algorithm (find the $k$-th smallest by partitioning around a random pivot) is\\
+a) $O(\log n)$ \quad b) $O(n)$ \quad c) $O(n\log n)$ \quad d) $O(n^2)$ \quad e) $O(kn)$
+
+\medskip
+\textbf{Problem 6.} In a DFS of a connected undirected graph, every non-tree edge connects\\
+a) two leaves \quad b) two vertices on the same level \quad c) a vertex and one of its ancestors\\ d) vertices in different subtrees of the root \quad e) the root and a leaf
+
+\medskip
+\textbf{Problem 7.} The running time of the Floyd-Warshall algorithm is\\
+a) $\Theta(|V| + |E|)$ \quad b) $\Theta(|V|\cdot|E|)$ \quad c) $\Theta(|V|^2)$ \quad d) $\Theta(|V|^3)$ \quad e) $\Theta(|E|\log|V|)$
+
+\medskip
+\textbf{Problem 8.} Which statement is known to be true?\\
+a) P $=$ NP \quad b) P $\subseteq$ NP \quad c) NP $\subseteq$ P \quad d) every NP-hard problem is in NP \quad e) None of the above
+\newpage
+
+\textbf{Problem 9.} (8 points) Prove, using a loop invariant, that the following algorithm returns $x^n$ for every integer $n \ge 0$.
+\begin{quote}
+$p := 1$; $b := x$; $e := n$\\
+while $e > 0$ do\\
+\hspace*{1.5em}if $e$ is odd then $p := p \cdot b$\\
+\hspace*{1.5em}$b := b \cdot b$\\
+\hspace*{1.5em}$e := \lfloor e/2 \rfloor$\\
+return $p$
+\end{quote}
+\work[6in]
+\newpage
+
+\textbf{Problem 10.} (8 points) Given a sequence of (not necessarily positive) real numbers $x_0, \ldots, x_{n-1}$, design an $O(n)$-time algorithm that finds the maximum sum of a consecutive subsequence (the empty subsequence has sum 0). Run it on $3, -5, 4, -1, 2, -6, 5$.
+\work[7.5in]
+\newpage
+
+\textbf{Problem 11.} (8 points) Given a sorted array $A[0..n-1]$ of distinct integers, design an $O(\log n)$-time algorithm that determines whether there is an index $i$ with $A[i] = i$.
+\work[8in]
+\newpage
+
+\textbf{Problem 12.} (8 points) Partition the array $7, 3, 10, 1, 8, 4, 9, 2$ with the quicksort partition procedure from class, using the first element as the pivot. Show the array after each swap and at the end, and give the final index of the pivot.
+\work[8in]
+\newpage
+
+\textbf{Problem 13.} (8 points) Insert the keys $15, 25, 8, 35, 18, 28$, in this order, into an empty hash table of size 10 with $h(k) = k \bmod 10$ and linear probing.\\
+(a) Show the final table (slots 0--9).
+\work[3in]
+(b) How many slots are probed by an unsuccessful search for 45?
+\work[2.5in]
+\newpage
+
+\textbf{Problem 14.} (10 points) Run the Bellman-Ford algorithm from $S$ on the directed graph with these edges, relaxing them in exactly this order in every round:
+\[ N\!\to\!C\ (3),\ Y\!\to\!N\ (-1),\ J\!\to\!Y\ (2),\ C\!\to\!J\ (-3),\ C\!\to\!Y\ (5),\ J\!\to\!N\ (4),\ S\!\to\!J\ (6),\ S\!\to\!C\ (4). \]
+Give the SP values after each round, the final distances, and say how you know there is no negative cycle.
+\work[7in]
+\newpage
+
+\textbf{Problem 15.} (8 points) Let $G$ be a connected undirected graph whose edge weights are all distinct, and let $e$ be the lightest edge of $G$. Prove that every minimum spanning tree of $G$ contains $e$.
+\work[8in]
+\newpage
+
+\textbf{Problem 16.} (8 points) Given positive integers $x_1, \ldots, x_n$ with sum $S$, design an $O(nS)$-time algorithm that splits them into two sets whose sums differ as little as possible, and outputs that minimum difference. Run it on $9, 6, 4, 2$.
+\work[7.5in]
+\newpage
+
+\textbf{Problem 17.} (10 points) Prove that \textsc{Vertex Cover} (given $G$ and $k$, does $G$ have a vertex cover of size at most $k$?) is NP-complete. You may use that \textsc{Clique} is NP-complete.
+\work[8in]
+\end{document}

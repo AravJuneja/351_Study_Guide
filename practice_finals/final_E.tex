@@ -1,0 +1,82 @@
+\input{preamble}
+\begin{document}
+\cover[150]{E}
+\textbf{Multiple-choice problems} (3 points each)
+
+\medskip
+\textbf{Problem 1.} $1 + \frac12 + \frac13 + \dots + \frac1n$ is\\
+a) $\Theta(1)$ \quad b) $\Theta(\log n)$ \quad c) $\Theta(\sqrt n)$ \quad d) $\Theta(n)$ \quad e) $\Theta(n\log n)$
+
+\medskip
+\textbf{Problem 2.} The number of swaps selection sort performs on $n$ elements is\\
+a) $n-1$ \quad b) $n\log n$ \quad c) $n(n-1)/2$ \quad d) $n^2$ \quad e) $\log n$
+
+\medskip
+\textbf{Problem 3.} Insertion sort that uses binary search to find each insertion point makes\\
+a) $\Theta(n)$ comparisons and $\Theta(n)$ moves \quad b) $\Theta(n\log n)$ comparisons and $\Theta(n^2)$ moves\\ c) $\Theta(n^2)$ comparisons and $\Theta(n)$ moves \quad d) $\Theta(n\log n)$ comparisons and moves \quad e) $\Theta(n^2)$ of both
+
+\medskip
+\textbf{Problem 4.} A sorted sequence of unknown length contains $z$ at index $i$. Doubling search finds $z$ with\\
+a) $O(1)$ \quad b) $O(\log i)$ \quad c) $O(\log n)$ \quad d) $O(i)$ \quad e) $O(\sqrt i)$ comparisons
+
+\medskip
+\textbf{Problem 5.} In a BFS tree of an undirected graph, a non-tree edge connects two vertices whose levels differ by\\
+a) exactly 0 \quad b) at most 1 \quad c) exactly 2 \quad d) at least 2 \quad e) any amount
+
+\medskip
+\textbf{Problem 6.} The parallel tournament algorithm finds the maximum of $n$ numbers with $\lfloor n/2\rfloor$ processors in\\
+a) $1$ \quad b) $\lceil\log_2 n\rceil$ \quad c) $\sqrt n$ \quad d) $n/2$ \quad e) $n-1$ rounds
+
+\medskip
+\textbf{Problem 7.} In the MapReduce word-count algorithm, each call to the reduce function receives\\
+a) one document \quad b) one (term, 1) pair \quad c) a term and the list of all its counts \quad d) all terms of one document \quad e) the final total
+
+\medskip
+\textbf{Problem 8.} $X$ is 1 with probability $1/2$ and 0 otherwise. Then $\mathrm{Var}(X)$ is\\
+a) 0 \quad b) 1/4 \quad c) 1/2 \quad d) 1 \quad e) 2
+\newpage
+
+\textbf{Problem 9.} (8 points) Prove by induction that for every $n \ge 1$, a $2^n \times 2^n$ board with any one square removed can be tiled by L-shaped pieces made of three squares.
+\work[7.5in]
+\newpage
+
+\textbf{Problem 10.} (6 points)\\
+(a) Solve the full-history recurrence $T(1) = 1$, $T(n) = 1 + \sum_{i=1}^{n-1} T(i)$ for $n \ge 2$.
+\work[4in]
+(b) Give a tight bound for $T(n) = 7T(n/2) + n^2$.
+\work[3in]
+\newpage
+
+\textbf{Problem 11.} (8 points) The function $f$ maps $A = \{0, 1, \ldots, 6\}$ to itself, given by the array $f = [1, 0, 0, 4, 3, 2, 5]$ (so $f(0) = 1$, $f(1) = 0$, \dots). Find the largest subset $S \subseteq A$ such that $f$ maps $S$ into $S$ and is one-to-one on $S$. Describe the algorithm you use and explain why it is correct.
+\work[7.5in]
+\newpage
+
+\textbf{Problem 12.} (8 points) Insert $10, 20, 30, 40, 50, 25$, in this order, into an initially empty AVL tree. Draw the tree after each rotation and the final tree.
+\work[8in]
+\newpage
+
+\textbf{Problem 13.} (8 points) Sort $329, 457, 657, 839, 436, 720, 355$ with least-significant-digit radix sort. Show the sequence after each pass, and explain why each pass must be stable.
+\work[8in]
+\newpage
+
+\textbf{Problem 14.} (8 points) Run Floyd-Warshall on the directed graph with vertices $Q, A, X, F$ (in this order) and edges
+\[ Q\!\to\!A\ (3),\ Q\!\to\!F\ (8),\ A\!\to\!X\ (2),\ X\!\to\!Q\ (1),\ X\!\to\!F\ (4),\ F\!\to\!A\ (1). \]
+Give the distance matrix at the start and after each middle vertex $m = Q, A, X, F$.
+\work[8in]
+\newpage
+
+\textbf{Problem 15.} (8 points) Given a DAG $G = (V, E)$ and vertices $s$ and $t$, design an $O(|V| + |E|)$-time algorithm that counts the number of different paths from $s$ to $t$.
+\work[8in]
+\newpage
+
+\textbf{Problem 16.} (8 points) Run First-Fit bin packing on the items $0.5, 0.7, 0.5, 0.2, 0.4, 0.2, 0.5, 0.1, 0.6$ (bins of size 1). Give the contents of each bin. Then prove that First-Fit always uses at most $2\cdot\mathrm{OPT} + 1$ bins.
+\work[7.5in]
+\newpage
+
+\textbf{Problem 17.} (8 points) A rooted tree has root 1, and the children of each node are: $1\colon 2, 3$;\ \ $2\colon 4, 5$;\ \ $3\colon 6$;\ \ $5\colon 7, 8$;\ \ $6\colon 9, 10$ (all other nodes are leaves). Give a dynamic programming algorithm for the maximum independent set of a tree, prove its running time is $O(n)$, and run it on this tree.
+\work[7.5in]
+\newpage
+
+\textbf{Problem 18.} (6 points) Build the \textsc{Clique} instance that the reduction from class produces from the 3-SAT expression $(x + y + \bar z)(\bar x + \bar y + z)(x + \bar y + \bar z)$: describe its vertices, its edges, and the value of $k$. Then give a clique of size $k$ and the satisfying assignment it corresponds to.
+\work[7in]
+\end{document}

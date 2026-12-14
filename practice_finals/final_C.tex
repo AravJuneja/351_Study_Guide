@@ -1,0 +1,98 @@
+\input{preamble}
+\begin{document}
+\cover[150]{C}
+\textbf{Multiple-choice problems} (3 points each)
+
+\medskip
+\textbf{Problem 1.} $\sum_{i=1}^{n} \log i$ is\\
+a) $\Theta(n)$ \quad b) $\Theta(\log n)$ \quad c) $\Theta(n\log n)$ \quad d) $\Theta(n^2)$ \quad e) $\Theta(\log^2 n)$
+
+\medskip
+\textbf{Problem 2.} The minimum number of comparisons that suffices to find both the maximum and the minimum of $n$ distinct numbers is about\\
+a) $n$ \quad b) $3n/2$ \quad c) $2n$ \quad d) $n\log n$ \quad e) $n^2/2$
+
+\medskip
+\textbf{Problem 3.} In the worst case, binary search on a sorted array of $n$ numbers makes\\
+a) $\Theta(1)$ \quad b) $\Theta(\log\log n)$ \quad c) $\Theta(\log n)$ \quad d) $\Theta(\sqrt n)$ \quad e) $\Theta(n)$ comparisons
+
+\medskip
+\textbf{Problem 4.} In the worst case, interpolation search on a sorted array of $n$ numbers makes\\
+a) $\Theta(1)$ \quad b) $\Theta(\log\log n)$ \quad c) $\Theta(\log n)$ \quad d) $\Theta(\sqrt n)$ \quad e) $\Theta(n)$ comparisons
+
+\medskip
+\textbf{Problem 5.} Which sorting algorithm is in place and uses $O(n\log n)$ comparisons in the worst case?\\
+a) Mergesort \quad b) Quicksort \quad c) Heapsort \quad d) Insertion sort \quad e) Bucket sort
+
+\medskip
+\textbf{Problem 6.} The height of an AVL tree with $n$ nodes is\\
+a) $\Theta(1)$ \quad b) $\Theta(\log n)$ \quad c) $\Theta(\sqrt n)$ \quad d) $\Theta(n)$ \quad e) depends on the insertion order, up to $n-1$
+
+\medskip
+\textbf{Problem 7.} In a hash table with linear probing, deleting a key is done by\\
+a) setting its slot to empty \quad b) marking its slot as ``deleted'' \quad c) shifting all later keys back\\ d) rehashing the whole table every time \quad e) deletion is not possible
+
+\medskip
+\textbf{Problem 8.} $A$ and $B$ are independent events with $\Pr(A) = 0.5$ and $\Pr(B) = 0.4$. Then $\Pr(A \cup B)$ is\\
+a) 0.2 \quad b) 0.5 \quad c) 0.7 \quad d) 0.9 \quad e) 0.1
+\newpage
+
+\textbf{Problem 9.} (8 points) Prove by induction that for every integer $n \ge 1$,
+\[ \sum_{i=1}^{n} i\cdot i! = (n+1)! - 1. \]
+\work[7.5in]
+\newpage
+
+\textbf{Problem 10.} (8 points)\\
+(a) Solve exactly: $a_n = 5a_{n-1} - 6a_{n-2}$ for $n \ge 2$, with $a_0 = 2$ and $a_1 = 5$.
+\work[4in]
+(b) Find the asymptotic behavior of $T(n) = 2T(\sqrt n) + \log_2 n$, with $T(2) = 1$.
+\work[3.5in]
+\newpage
+
+\textbf{Problem 11.} (8 points) Among $n$ people, a \emph{celebrity} is someone who is known by everyone else but knows no one. You may only ask questions of the form ``Does person $i$ know person $j$?''. Design an algorithm that determines whether a celebrity exists (and finds them) using $O(n)$ questions. Give the exact worst-case number of questions your algorithm asks.
+\work[7.5in]
+\newpage
+
+\textbf{Problem 12.} (8 points) Sort the sequence $7, 3, 9, 1, 6, 2, 8, 4$ with mergesort (split each part into halves of equal size). Show the result of every merge, and count the total number of comparisons between elements.
+\work[8in]
+\newpage
+
+\textbf{Problem 13.} (8 points) Insert the keys $50, 30, 70, 20, 40, 60, 80, 35, 45$, in this order, into an initially empty binary search tree.\\
+(a) Draw the tree and give its height.
+\work[3.5in]
+(b) Delete $30$ using the method from class, and draw the resulting tree.
+\work[3in]
+\newpage
+
+\textbf{Problem 14.} (8 points) An undirected graph is given by adjacency lists (neighbors are considered in the order listed):
+
+\medskip
+\begin{tabular}{ll}
+$R$: $F, N, T$ & $F$: $R, Q, A$\\
+$N$: $R, L$ & $T$: $R, L, Q$\\
+$Q$: $F, T$ & $A$: $F$\\
+$L$: $N, T$ &
+\end{tabular}
+
+\medskip
+(a) Give the order in which DFS starting at $R$ marks the vertices, and list the DFS-tree edges.
+\work[2.8in]
+(b) Give the order in which BFS starting at $R$ marks the vertices, and the level of each vertex.
+\work[2.8in]
+\newpage
+
+\textbf{Problem 15.} (8 points) A directed acyclic graph has the edges
+\[ P\to K,\ P\to B,\ K\to Z,\ B\to Z,\ B\to H,\ Z\to M,\ H\to M,\ H\to D,\ G\to B,\ G\to D. \]
+Run the topological sorting algorithm from class (queue of in-degree-0 vertices). When several vertices are added to the queue at the same time, add them in alphabetical order. Give the labeling order.
+\work[7in]
+\newpage
+
+\textbf{Problem 16.} (10 points) There are $n$ items; item $i$ has an integer weight $w_i > 0$ and value $v_i > 0$. Design an $O(nW)$-time algorithm that finds the maximum total value of a set of items whose total weight is at most $W$. Then run it on weights $3, 4, 2, 5$, values $4, 5, 3, 8$, and $W = 9$, and give an optimal set.
+\work[7.5in]
+\newpage
+
+\textbf{Problem 17.} (10 points) Recall the reduction from SAT to 3-SAT.\\
+(a) Convert the clauses $(x_1 + x_2 + x_3 + x_4 + x_5)$ and $(x_6)$ into 3-CNF clauses (each with exactly three literals).
+\work[3.5in]
+(b) Explain why the original expression is satisfiable if and only if the new one is, and why this proves that 3-SAT is NP-complete.
+\work[3.5in]
+\end{document}

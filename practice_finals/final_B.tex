@@ -1,0 +1,63 @@
+\input{preamble}
+\begin{document}
+\cover{B}
+\textbf{Multiple-choice problems} (4 points each)
+
+\medskip
+\textbf{Problem 1.} Let $T(n) = 2T(n/2) + n^2$ and $T(1) = 1$. Then $T(n)$ is\\
+a) $\Theta(n)$ \quad b) $\Theta(n\log n)$ \quad c) $\Theta(n^2)$ \quad d) $\Theta(n^2\log n)$ \quad e) None of the above
+
+\medskip
+\textbf{Problem 2.} Which algorithm sorts $n$ integers, each with $k$ decimal digits, in $O(nk)$ time?\\
+a) Mergesort \quad b) Quicksort \quad c) Heapsort \quad d) LSD radix sort \quad e) Insertion sort
+
+\medskip
+\textbf{Problem 3.} The worst-case number of comparisons to insert a key into a max-heap of $n$ elements is\\
+a) $O(1)$ \quad b) $O(\log n)$ \quad c) $O(n)$ \quad d) $O(n\log n)$ \quad e) $O(\sqrt n)$
+
+\medskip
+\textbf{Problem 4.} The running time of the Bellman-Ford algorithm on $G = (V, E)$ is\\
+a) $O(|V| + |E|)$ \quad b) $O((|V|+|E|)\log|V|)$ \quad c) $O(|V|\cdot|E|)$ \quad d) $O(|V|^3)$ \quad e) $O(|E|\log|E|)$
+
+\medskip
+\textbf{Problem 5.} If $A$ is polynomially reducible to $B$ and $A$ is NP-complete, then\\
+a) $B \in$ P \quad b) $B$ is NP-hard \quad c) $A \in$ P \quad d) $B \in$ NP \quad e) None of the above
+
+\medskip
+\textbf{Problem 6.} The expected value of the sum of two fair dice is\\
+a) 6 \quad b) 7 \quad c) 3.5 \quad d) 12 \quad e) 36
+\newpage
+
+\textbf{Problem 7.} (16 points) Consider the following functions:\\[4pt]
+(func 0) $n!$ \qquad (func 1) $2^{\log_2 n}$ \qquad (func 2) $n\log n$\\
+(func 3) $\log(n!)$ \qquad (func 4) $\sqrt n$ \qquad (func 5) $3^n$
+
+\medskip
+Complete the table below. For each entry in row \emph{func i} and column \emph{func j}, write exactly one of $O$, $\Omega$, or $\Theta$ to indicate the strongest asymptotic relation of the form \emph{func i} $= O/\Omega/\Theta$(\emph{func j}). Choose $\Theta$ whenever both $O$ and $\Omega$ hold. No proofs are required.
+\gtable
+\newpage
+
+\textbf{Problem 8.} (10 points) The keys $5, 12, 3, 18, 7, 15, 9$ are inserted, in this order, into an initially empty max-heap stored in an array.
+
+(a) Show the array after all seven insertions.
+\work[3in]
+(b) Show the array after one Remove-Max operation on the heap from (a).
+\work[3in]
+\newpage
+
+\textbf{Problem 9.} (14 points) An $r \times c$ grid has a nonnegative cost $G[i][j]$ in each cell. A path starts at the top-left cell, ends at the bottom-right cell, and moves only right or down; its cost is the sum of the cells it visits. Design an $O(rc)$-time algorithm that finds the minimum cost of such a path. Then run it on
+\[ G = \begin{bmatrix} 3 & 1 & 4 & 2\\ 2 & 7 & 1 & 8\\ 5 & 2 & 6 & 1 \end{bmatrix}. \]
+\work[7in]
+\newpage
+
+\textbf{Problem 10.} (12 points) Design an $O(|V| + |E|)$-time algorithm that decides whether an undirected graph $G = (V, E)$ is bipartite.
+\work[8in]
+\newpage
+
+\textbf{Problem 11.} (12 points) \textsc{Set Cover}: given a universe $U$, a collection $S_1, \ldots, S_m$ of subsets of $U$, and an integer $k$, are there at most $k$ of the subsets whose union is $U$? Prove that \textsc{Set Cover} is NP-complete.
+\work[8in]
+\newpage
+
+\textbf{Problem 12.} (12 points) Prove by induction that $2^n > n^2$ for every integer $n \ge 5$.
+\work[8in]
+\end{document}
