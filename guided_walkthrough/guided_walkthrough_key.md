@@ -1,4 +1,4 @@
-# p022 key: Night-before sweep
+# p022 key: Guided walkthrough
 Traces were checked with Python. Indices are 0-based.
 
 ## A. Induction

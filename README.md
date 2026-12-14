@@ -3,7 +3,7 @@ Generated with Opus 5.5
 
 **Practice finals** (Claude-generated): [A](practice_finals/final_A.pdf) ([key](practice_finals/final_A_key.md)) · [B](practice_finals/final_B.pdf) ([key](practice_finals/final_B_key.md)) · [C](practice_finals/final_C.pdf) ([key](practice_finals/final_C_key.md)) · [D](practice_finals/final_D.pdf) ([key](practice_finals/final_D_key.md)) · [E](practice_finals/final_E.pdf) ([key](practice_finals/final_E_key.md))
 
-**Night-before sweep** (103 quick-recall questions over every topic): [sheet](night_before/night_before_sweep.pdf) ([key](night_before/night_before_sweep_key.md))
+**Guided walkthrough** (103 quick-recall questions over every topic): [sheet](guided_walkthrough/guided_walkthrough.pdf) ([key](guided_walkthrough/guided_walkthrough_key.md))
 
 ---
 
