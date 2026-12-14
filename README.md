@@ -2,7 +2,7 @@
 Generated with Opus 5.5
 
 > ## ⭐ Start here: [Guided walkthrough](guided_walkthrough/guided_walkthrough.pdf)
-> **103 quick-recall questions + traces covering every topic on the final**, in course order (16 pages, ~4–5 hours).
+> **103 quick-recall questions + traces covering every topic on the final**, in course order (29 pages with room to write, ~4–5 hours).
 >
 > - All 4 recurrence forms, the Master theorem and full-history recurrences
 > - Every data structure: arrays/lists, stacks/queues, hashing, BST, AVL, heaps

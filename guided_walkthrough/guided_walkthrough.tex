@@ -1,13 +1,13 @@
 \documentclass[11pt]{article}
 \usepackage[letterpaper,margin=0.8in]{geometry}
-\usepackage{amsmath,amssymb,tikz}
+\usepackage{amsmath,amssymb,tikz,needspace}
 \usetikzlibrary{arrows.meta}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \newcommand{\work}[1][0.8in]{\par\vspace*{#1}}
 \newcounter{q}
-\newcommand{\Q}{\par\medskip\refstepcounter{q}\textbf{\arabic{q}.}\ }
-\newcommand{\sect}[1]{\par\bigskip{\large\textbf{#1}}\par\hrule\smallskip}
+\newcommand{\Q}{\par\needspace{1.6in}\medskip\refstepcounter{q}\textbf{\arabic{q}.}\ }
+\newcommand{\sect}[1]{\par\needspace{2.5in}\bigskip{\large\textbf{#1}}\par\hrule\smallskip}
 \tikzset{v/.style={circle,draw,minimum size=6mm,inner sep=0pt,font=\small},
   w/.style={font=\scriptsize,fill=white,inner sep=1pt}}
 \begin{document}
@@ -17,126 +17,126 @@ Indices are 0-based. Break ties alphabetically.
 %=====================================================================
 \sect{A. Induction and proofs (L1, L3)}
 \Q State the induction principle. How does strong induction differ?
-\work
+\work[1.6in]
 \Q State the principle of reversed induction. Which lecture theorem uses it, and on which infinite set?
-\work
+\work[1.6in]
 \Q A loop invariant proof has three parts. Name them.
-\work
+\work[1.6in]
 \Q How many regions do $n$ lines in general position make? Give the recurrence and the closed form.
-\work
+\work[1.6in]
 \Q $x^n - 1$ is divisible by $x - 1$: write the one-line rewrite that makes the induction step work.
-\work
+\work[1.6in]
 \Q $\frac12 + \frac14 + \dots + \frac1{2^n} < 1$: why does the plain step fail, and what is the trick?
-\work
+\work[1.6in]
 \Q Regions formed by $n$ lines can be 2-colored: what do you do when the $n$-th line is added?
-\work
+\work[1.6in]
 \Q When you strengthen the induction hypothesis to $P \wedge Q$, what exactly must the step prove?
-\work[0.6in]
+\work[1.2in]
 
 %=====================================================================
 \sect{B. Asymptotics and sums (L2)}
 \Q Define $O$, $\Omega$, $\Theta$, $o$, $\omega$.
-\work[1.1in]
+\work[2.2in]
 \Q Which operations on $O$-bounds are allowed? Which are not?
-\work[0.6in]
+\work[1.2in]
 \Q Order from slowest to fastest: $n!$,\ $\sqrt n$,\ $2^n$,\ $\log n$,\ $n\log n$,\ $(\log n)^3$,\ $n^n$,\ $3^n$,\ $n^2$,\ $2^{\sqrt{\log n}}$,\ $1$.
-\work
+\work[1.8in]
 \Q Give the closed form or $\Theta$:\quad
 $\sum_{i=1}^n i$ \quad $\sum_{i=1}^n i^2$ \quad $\sum_{i=0}^n 2^i$ \quad $\sum_{i=1}^n i2^i$ \quad $H_n$ \quad $\sum_{i=1}^n \lfloor\log_2 i\rfloor$ \quad $\log n!$ \quad $\sum_{i=1}^n i^k$
-\work[1.3in]
+\work[3.2in]
 \Q $\log_b a = \ ?$\qquad $\log_a x$ in terms of base $b$\,?\qquad $b^{\log_a x} = \ ?$
-\work[0.6in]
+\work[1.2in]
 \Q For each pair give the strongest of $O$, $\Omega$, $\Theta$:\\
 (a) $(\log n)^{\log n}$ vs $n^{\log\log n}$\qquad (b) $2^{n+\log n}$ vs $2^n$\qquad (c) $n/(\log n)^2$ vs $\sqrt n\log n$\qquad (d) $\log n$ vs $\log(n^2)$\qquad (e) $n2^n$ vs $3^n$
-\work[1.1in]
+\work[2.6in]
 \Q Define time complexity and space complexity.
-\work[0.6in]
+\work[1.2in]
 
 %=====================================================================
 \sect{C. Designing algorithms by induction (L3--L4, HW2)}
 \Q One-to-one mapping: which element is removed at each step, why can't it be in $S$, and what is the running time?
-\work
+\work[1.6in]
 \Q Celebrity: what does one question let you do? What is the maximum number of questions?
-\work
+\work[1.6in]
 \Q Horner's rule: which coefficient is removed in the induction? How many multiplications and additions? Evaluate $2x^3 - x^2 + 3x + 5$ at $x = 2$, writing $p$ after each step.
-\work
+\work[1.6in]
 \Q Maximum consecutive subsequence: state the strengthened hypothesis. Run it on $3, -5, 4, -1, 2, -6, 5$, writing (max suffix, global max) after each element.
-\work[1.2in]
+\work[2.8in]
 \Q Majority (HW2 Q8, at most $n$ comparisons): what is the elimination idea?
-\work[0.6in]
+\work[1.2in]
 \Q Corrupted linked list (HW2 Q9, $O(1)$ space): what is the technique?
-\work[0.6in]
+\work[1.2in]
 
 %=====================================================================
 \sect{D. Recurrences (L5--L6)}
 \Q Solve $a_n = r\,a_{n-1}$, $a_0 = k$.
-\work[0.5in]
+\work[1.2in]
 \Q Solve $a_n = 5a_{n-1} - 6a_{n-2}$, $a_0 = 1$, $a_1 = 4$. What changes in the general solution if the two roots are equal?
-\work[1.1in]
+\work[2.2in]
 \Q Solve $a_n = a_{n-1} + n$, $a_0 = k$.
-\work[0.6in]
+\work[1.2in]
 \Q Solve $a_n = 2a_{\lfloor n/2\rfloor} + n$, $a_2 = 2$, for $n$ a power of 2.
-\work[1.1in]
+\work[2.2in]
 \Q State the theorem for $T(n) = aT(n/b) + cn^k$ (all three cases).
-\work
+\work[1.6in]
 \Q Give a tight bound:\quad (a) $8T(n/2) + n^2$\quad (b) $4T(n/2) + n^2$\quad (c) $2T(n/2) + n^2$\quad (d) $3T(n/3) + n$\quad (e) $7T(n/2) + n^2$
-\work
+\work[2.2in]
 \Q Solve $T(n) = 2T(\sqrt n) + \log n$.
-\work
+\work[1.6in]
 \Q Solve $T(n) = 1 + \sum_{i=1}^{n-1} T(i)$, $T(1) = 1$. Watch the base case.
-\work
+\work[1.6in]
 \Q The recurrence $T(n) = (n-1) + \frac2n\sum_{i=1}^{n-1} T(i)$: which algorithm, what is the first move, and what does it solve to?
-\work
+\work[1.6in]
 
 %=====================================================================
 \sect{E. Data structures (L7, L12--L15)}
 \Q Array vs linked list: access to element $i$, insert/delete in the middle, extra space.
-\work[0.6in]
+\work[1.2in]
 \Q Stack vs queue: policy and the cost of each operation. In a circular-array queue, what happens to \texttt{tail} at the end of the array?
-\work
+\work[1.6in]
 \Q A sequence of $n$ P's (push) and $n$ O's (pop) is valid when? Is \texttt{PPOPOOPO} valid? \texttt{PPOOOPPO}?
-\work[0.6in]
+\work[1.2in]
 \Q Hashing: what does direct addressing cost in space? Define a universal hash family.
-\work
+\work[1.6in]
 \Q Chaining: worst-case insert, average search/delete (in terms of $n$, $m$). Define the load factor.
-\work[0.6in]
+\work[1.2in]
 \Q Linear probing, $m = 7$, $h(k) = k \bmod 7$. Insert $15, 22, 8, 29, 3$. Give the final table. Why is delete awkward here?
-\work
+\work[1.6in]
 \Q Adjacency list vs matrix: space, edge-check time, when to use each.
-\work[0.6in]
+\work[1.2in]
 \Q Graph facts: $\sum_v \deg(v) = \ ?$\quad max edges in a simple graph?\quad edges of $K_{a,b}$?\quad three equivalent definitions of a tree?\quad bipartite $\iff$ ?
-\work
+\work[2.4in]
 \Q Height of a single-node tree? Of an empty tree? Define depth.
-\work[0.5in]
+\work[1.2in]
 \Q BST: insert $50, 30, 70, 20, 40, 25, 60, 45, 35$, then delete $50$. Draw the final tree. What is the worst-case cost of an operation, and when does it happen?
-\work[1.6in]
+\work[3.8in]
 \Q AVL: the defining property, its height, and how it is restored. Draw the BST and the AVL tree after inserting $1, 2, \dots, 7$ in order; give both heights.
-\work[1.6in]
+\work[3.8in]
 \Q Order-statistic tree (HW4 Q4): what extra field does each node store, and how does \textsc{Find\_Smallest}$(k)$ use it?
-\work
+\work[1.6in]
 \Q Heap (max): the heap property. In a 0-based array, where are the children and parent of index $i$?
-\work[0.5in]
+\work[1.2in]
 \Q Insert $4, 9, 2, 7, 11, 5, 8$ one at a time into an empty max-heap. Give the array after each insert, then after one remove-max.
-\work[1.4in]
+\work[3.5in]
 \Q Max comparisons for heap insert? For remove-max? Cost of building a heap top-down?
-\work[0.6in]
+\work[1.2in]
 \Q Decide whether the $k$-th largest in a heap is $\le x$ in $O(k)$ (HW4 Q6): what is the idea?
-\work[0.6in]
+\work[1.2in]
 
 %=====================================================================
 \sect{F. Searching (L8, HW3)}
 \Q Binary search (as in the lecture, $M = \lceil (L+R)/2\rceil$) for $37$ in $[3, 8, 15, 21, 29, 37, 44, 52, 60]$. List $(L, R, M)$ at each step.
-\work
+\work[1.6in]
 \Q Cyclic min of $[40, 52, 61, 7, 13, 22, 31]$ (as in the lecture, $M = \lfloor (L+R)/2 \rfloor$). List $(L, R, M)$ and the answer. Which two entries are compared?
-\work
+\work[1.6in]
 \Q Sorted distinct integers, find $a_i = i$: why can you discard half?
-\work[0.5in]
+\work[1.2in]
 \Q Unknown size: how do you find the range, what does it cost, and when is it better than plain binary search?
-\work[0.6in]
+\work[1.2in]
 \Q Interpolation search: the next-guess formula, the average cost, and an input that takes $\Omega(n)$ (HW3 Q3).
-\work
+\work[1.6in]
 \Q ``Smallest time $t$ at which $K$ items are done'' (midterm practice P5): what is the technique?
-\work[0.5in]
+\work[1.2in]
 
 %=====================================================================
 \sect{G. Sorting and selection (L9--L11, L14--L15)}
@@ -160,49 +160,49 @@ MSD / lexicographic & & & & & \\\hline
 \end{tabular}
 \end{center}
 \Q Insertion sort: worst-case comparisons and moves. What changes if you binary-search the insert position?
-\work[0.6in]
+\work[1.2in]
 \Q Merge $[2, 5, 9]$ with $[3, 4, 10, 12]$. How many comparisons? What is the mergesort recurrence?
-\work[0.6in]
+\work[1.2in]
 \Q Quicksort: the partition invariant, the worst-case input and its comparison count, and the probability that a given element is the pivot.
-\work
+\work[1.6in]
 \Q Partition $6, 2, 8, 5, 10, 9, 12, 1, 15, 5$ around pivot $6$: which elements end up left of it, and which right?
-\work[0.5in]
+\work[1.2in]
 \Q Lower bound for comparison sorting, and why.
-\work[0.5in]
+\work[1.2in]
 \Q Max and min together: how many comparisons, and how?
-\work[0.5in]
+\work[1.2in]
 \Q Radix LSD on $329, 457, 657, 839, 436, 720, 355$: the list after each pass. Why must each pass be stable?
-\work
+\work[2.6in]
 \Q Sort $n$ integers in $0..n^2-1$ in $O(n)$ (HW3 Q8): how?
-\work[0.5in]
+\work[1.2in]
 \Q MSD on \texttt{cab, ab, bb, cd, a, c, cda}: the final order.
-\work[0.5in]
+\work[1.2in]
 \Q Selection ($k$-th smallest): average and worst time of the quicksort-style method. When does sorting beat running max/min $k$ times?
-\work[0.6in]
+\work[1.2in]
 \Q Remove duplicates in $O(n\log n)$; two-set sum in $O(n\log n)$ and in average $O(n)$; disjoint sets with $m \ll n$ (HW3 Q4, Q6, Q7, HW4 Q2): one line each.
-\work
+\work[3.0in]
 
 %=====================================================================
 \sect{H. Probability (slides, L11--L12)}
 \Q The three axioms. $\Pr(\overline A) = \ ?$\quad $\Pr(A \cup B) = \ ?$
-\work[0.6in]
+\work[1.2in]
 \Q Define independent events and $\Pr(B \mid A)$. Are disjoint events independent?
-\work[0.6in]
+\work[1.2in]
 \Q Drug test (Women / Men): Success 200 / 1800, Failure 1800 / 200. $A$ = woman, $B$ = fails. Find $\Pr(A)$, $\Pr(B)$, $\Pr(AB)$, $\Pr(B \mid A)$. Independent?
-\work
+\work[1.6in]
 \Q Three dice: $\Pr(\text{sum} = 5)$, $E[\text{sum}]$, $E[\text{product}]$.
-\work
+\work[1.6in]
 \Q $\mathrm{Var}(X) = \ ?$ (both forms). What does linearity of expectation say?
-\work[0.6in]
+\work[1.2in]
 
 %=====================================================================
 \sect{I. Design techniques (L16, HW5, midterm practice)}
 \Q One line each, and when you'd use it: divide and conquer, backtracking, greedy, dynamic programming.
-\work
+\work[1.6in]
 \Q Coins $25, 10, 4$, amount $41$: what does greedy give, and what is optimal?
-\work[0.5in]
+\work[1.2in]
 \Q Subset sum: a counterexample to greedy; the backtracking time; the DP table size and time.
-\work
+\work[1.6in]
 \Q Fill the subset-sum DP table for sizes $2, 4, 5$ and $K = 9$ (T/F). Recover a subset.
 \renewcommand{\arraystretch}{1.6}
 \begin{center}
@@ -215,10 +215,11 @@ $i \backslash k$ & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9\\\hline
 3 & & & & & & & & & & \\\hline
 \end{tabular}
 \end{center}
-\Q Partition into two equal-sum halves in $O(nS)$ (HW5 Q1): how?
-\work[0.5in]
-\Q LCS: the recurrence and the time. LCS length of \texttt{BDCAB} and \texttt{ABCB}, and one LCS.
 \work[1.4in]
+\Q Partition into two equal-sum halves in $O(nS)$ (HW5 Q1): how?
+\work[1.2in]
+\Q LCS: the recurrence and the time. LCS length of \texttt{BDCAB} and \texttt{ABCB}, and one LCS.
+\work[2.8in]
 \Q Max independent set in a tree: the recurrence. Find it for this tree.
 
 \begin{center}
@@ -226,15 +227,15 @@ $i \backslash k$ & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9\\\hline
 \node[v]{r} child{node[v]{a} child{node[v]{c}} child{node[v]{d}}} child{node[v]{b} child{node[v]{e} child{node[v]{f}} child{node[v]{g}}}};
 \end{tikzpicture}
 \end{center}
-\work[0.6in]
+\work[1.2in]
 \Q First-Fit on $0.5, 0.7, 0.5, 0.2, 0.4, 0.2, 0.5, 0.1, 0.6$: the bins. What guarantee does First-Fit have, and why?
-\work
+\work[1.6in]
 \Q Minimize $\sum w_i C_i$ (midterm practice P4): sort by what, and what proof technique?
-\work[0.5in]
+\work[1.2in]
 
 %=====================================================================
 \sect{J. Graph algorithms (L17--L21, HW4--HW5)}
-\par\medskip\noindent\begin{minipage}{\linewidth}
+\par\needspace{5in}\medskip\noindent\begin{minipage}{\linewidth}
 For \ref{q:dfs}--\ref{q:bfs} use graph $G_1$, starting at $R$, visiting neighbors alphabetically.
 \begin{center}
 \begin{tikzpicture}[scale=1.1]
@@ -247,10 +248,10 @@ For \ref{q:dfs}--\ref{q:bfs} use graph $G_1$, starting at $R$, visiting neighbor
 \end{center}
 \end{minipage}
 \Q\label{q:dfs} DFS: the visit order and the tree edges. Time? What kind of edge can never appear in an undirected DFS tree?
-\work
+\work[1.6in]
 \Q\label{q:bfs} BFS: the visit order and the level of each vertex. What does the BFS tree give you? Non-tree edges join levels that differ by at most how much?
-\work
-\par\medskip\noindent\begin{minipage}{\linewidth}
+\work[1.6in]
+\par\needspace{5in}\medskip\noindent\begin{minipage}{\linewidth}
 For \ref{q:topo}--\ref{q:dagsp} use this DAG.
 \begin{center}
 \begin{tikzpicture}[scale=1.1,->,>={Stealth}]
@@ -263,10 +264,10 @@ For \ref{q:topo}--\ref{q:dagsp} use this DAG.
 \end{center}
 \end{minipage}
 \Q\label{q:topo} Topological sort (queue of in-degree-0 vertices): the order. Why does a DAG always have an in-degree-0 vertex? Time?
-\work
+\work[1.6in]
 \Q\label{q:dagsp} Shortest distances from $G$ using the topological order. Time?
-\work
-\par\medskip\noindent\begin{minipage}{\linewidth}
+\work[1.6in]
+\par\needspace{5in}\medskip\noindent\begin{minipage}{\linewidth}
 For \ref{q:dij}--\ref{q:prim} use this undirected graph, starting at $S$.
 \begin{center}
 \begin{tikzpicture}[scale=1.15]
@@ -280,52 +281,52 @@ For \ref{q:dij}--\ref{q:prim} use this undirected graph, starting at $S$.
 \end{center}
 \end{minipage}
 \Q\label{q:dij} Dijkstra: the marking order, the final distances and the shortest-path tree edges. Time with a heap? Why can it fail with negative edges?
-\work[1.2in]
+\work[3.0in]
 \Q\label{q:prim} Prim: the marking order, the tree edges and the total cost. Time? What is the induction hypothesis in its proof?
-\work[1.1in]
+\work[2.8in]
 \Q Bellman-Ford from $S$, relaxing edges in this order each round: $U{\to}Y\,(2)$, $X{\to}U\,(-3)$, $S{\to}U\,(4)$, $S{\to}X\,(5)$, $X{\to}Y\,(4)$. Give $(U, X, Y)$ after each round. How many rounds, what time, and how do you detect a negative cycle?
-\work[1.1in]
+\work[3.0in]
 \Q Floyd-Warshall on $P{\to}Q\,4$, $Q{\to}R\,1$, $R{\to}P\,2$, $P{\to}R\,7$, $Q{\to}P\,9$, with middle vertex $m = P, Q, R$ in that order. Give the matrix at the start and after each $m$. Time? Which loop must be outermost?
-\work[1.6in]
+\work[4.5in]
 \Q One line each: Ham.\ path in a DAG in linear time (HW5 Q8); 2SAT (HW5 Q6); $\Delta+1$ coloring (HW4 Q3); MST after one edge's cost changes (HW5 Q9); checkerboard with opposite corners removed (HW4 Q7).
-\work[1.5in]
+\work[4.5in]
 
 %=====================================================================
 \sect{K. NP-completeness (L21--L23)}
 \Q Define: decision problem, P, NP, EXP, certificate. Which inclusion is known?
-\work
+\work[1.6in]
 \Q Define: polynomial reduction $A \le_p B$, NP-hard, NP-complete.
-\work
+\work[1.6in]
 \Q The two steps to prove $X$ is NP-complete. Which direction does the reduction go?
-\work[0.6in]
+\work[1.2in]
 \Q Cook's theorem. How fast can backtracking solve SAT?
-\work[0.4in]
+\work[1.2in]
 \Q SAT $\to$ 3-SAT: rewrite $(x_1)$, $(x_1 + x_2)$ and $(x_1 + x_2 + x_3 + x_4 + x_5)$ as 3-clauses.
-\work
+\work[2.6in]
 \Q 3-SAT $\to$ Clique: the vertices, the edges and $k$. Why does a clique of size $m$ give a consistent assignment?
-\work
+\work[1.6in]
 \Q Clique $\to$ Vertex Cover: the new graph and the new $k$. Why does it work?
-\work
+\work[1.6in]
 \Q Reduced from what: Independent Set, Dominating Set, Hamiltonian cycle/path, Set Cover, $k$-coloring (HW5 Q11)?
-\work[0.6in]
+\work[1.2in]
 \Q P or NP-complete? Shortest path, MST, 2SAT, 3SAT, Ham.\ path in a DAG, Ham.\ path in a general graph, 2-coloring, 3-coloring, vertex cover, bin packing.
-\work[0.6in]
+\work[1.2in]
 
 %=====================================================================
 \sect{L. Parallel algorithms and MapReduce (L24--L25)}
 \Q Define $T(n, p)$, speed-up $S(p)$ and perfect speed-up. With $p/k$ processors instead of $p$, what time can you get?
-\work[0.6in]
-\Q Shared-memory model vs interconnection network: one line each.
-\work[0.5in]
-\Q Parallel max of $n$ numbers: the number of rounds, processors, $T$ and the speed-up.
-\work[0.6in]
-\Q Parallel prefix: the induction hypothesis and the combine step. Run it on $3, 1, 4, 1, 5, 9, 2, 6$ with $+$ (show the left-half prefixes, the right-half prefixes, then the combine). What are $T(n, n)$ and the speed-up? What property of the operation is needed?
 \work[1.2in]
+\Q Shared-memory model vs interconnection network: one line each.
+\work[1.2in]
+\Q Parallel max of $n$ numbers: the number of rounds, processors, $T$ and the speed-up.
+\work[1.2in]
+\Q Parallel prefix: the induction hypothesis and the combine step. Run it on $3, 1, 4, 1, 5, 9, 2, 6$ with $+$ (show the left-half prefixes, the right-half prefixes, then the combine). What are $T(n, n)$ and the speed-up? What property of the operation is needed?
+\work[3.5in]
 \Q MapReduce: what do map, shuffle and reduce do? What are combine and partition for?
-\work
+\work[1.6in]
 \Q Word count on $d_1 = $ ``red fish blue fish'', $d_2 = $ ``blue sky'': the map output, the shuffle output and the reduce output.
-\work
+\work[2.8in]
 \Q MapReduce sort: what must the hash function satisfy? MapReduce BFS: what does one round compute?
-\work[0.6in]
+\work[1.2in]
 
 \end{document}
