@@ -3,9 +3,13 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
 
 ---
 
-## 1. Induction and proofs (L1, L3 §2)
+<details>
+<summary><b>1. Induction and proofs (L1, L3 §2)</b></summary>
 
-### Principles
+
+<details>
+<summary>Principles</summary>
+
 - **Plain**
   - Base: holds for n = 1
   - Step: holds for n−1 ⇒ holds for n
@@ -19,24 +23,44 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
   - **2.** One pass keeps it true
   - **3.** At exit it gives the answer
 
-### L1 Ex 1: $x^n - 1$ is divisible by $x-1$
+
+</details>
+
+<details>
+<summary>L1 Ex 1: $x^n - 1$ is divisible by $x-1$</summary>
+
 - Induct on n; base n = 1: $x-1$ divides itself
 - Trick: rewrite using the smaller case
   - $x^n - 1 = x(x^{n-1}-1) + (x-1)$
 - First term divisible by the hypothesis, second obviously
 
-### L1 Ex 2: $\sum_{i=1}^n i = \frac{n(n+1)}2$
+
+</details>
+
+<details>
+<summary>L1 Ex 2: $\sum_{i=1}^n i = \frac{n(n+1)}2$</summary>
+
 - Base: $1 = \frac{1\cdot2}{2}$
 - Step: $S(n+1) = S(n) + (n+1) = \frac{n(n+1)}2 + (n+1) = \frac{(n+1)(n+2)}2$
 
-### L1 Ex 3 (Bernoulli): $1+x \ge 0 \Rightarrow (1+x)^n \ge 1+nx$
+
+</details>
+
+<details>
+<summary>L1 Ex 3 (Bernoulli): $1+x \ge 0 \Rightarrow (1+x)^n \ge 1+nx$</summary>
+
 - Base n = 1: equal
 - Step
   - $(1+x)^{n+1} = (1+x)^n(1+x)$
   - $\ge (1+nx)(1+x)$ (hypothesis, and $1+x \ge 0$ so the inequality keeps its direction)
   - $= 1 + (n+1)x + nx^2 \ge 1+(n+1)x$ since $nx^2 \ge 0$
 
-### L1 Ex 4: n lines in general position make $\frac{n(n+1)}2 + 1$ regions
+
+</details>
+
+<details>
+<summary>L1 Ex 4: n lines in general position make $\frac{n(n+1)}2 + 1$ regions</summary>
+
 - General position: no two parallel, no three through one point
 - Guess from small cases: 2, 4, 7 → the n-th line adds n regions
 - Outer induction: $P(n+1) = P(n) + (n+1)$ → closed form
@@ -47,7 +71,12 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
   - Every other region is unaffected → n + 1 total
 - Two inductions, one inside the other
 
-### L1 Ex 5: regions formed by any lines can be 2-colored
+
+</details>
+
+<details>
+<summary>L1 Ex 5: regions formed by any lines can be 2-colored</summary>
+
 - Base: 1 line, 2 sides, 2 colors
 - Step (add line n)
   - Keep the colors on one side
@@ -56,13 +85,23 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
   - Same side of the new line: they differed before; flipping both keeps them different
   - Border is on the new line: they were one region before (same color); one got flipped → different
 
-### L3 §2.1: $\frac12+\frac14+\dots+\frac1{2^n} < 1$
+
+</details>
+
+<details>
+<summary>L3 §2.1: $\frac12+\frac14+\dots+\frac1{2^n} < 1$</summary>
+
 - Wrong way: add $\frac1{2^{n+1}}$ at the end → hypothesis says < 1, the sum may now exceed 1
 - Right way: peel off the *first* term
   - $\frac12 + \left(\frac14+\dots+\frac1{2^{n+1}}\right) = \frac12 + \frac12\left(\frac12+\dots+\frac1{2^n}\right)$
   - Bracket < 1 by hypothesis → total $< \frac12 + \frac12 = 1$
 
-### L3 §2.2: AM–GM $(x_1\cdots x_n)^{1/n} \le \frac{x_1+\dots+x_n}n$
+
+</details>
+
+<details>
+<summary>L3 §2.2: AM–GM $(x_1\cdots x_n)^{1/n} \le \frac{x_1+\dots+x_n}n$</summary>
+
 - (reverse induction)
 - Part 1: powers of 2
   - n = 2: $\sqrt{x_1x_2} \le \frac{x_1+x_2}2 \iff (\sqrt{x_1}-\sqrt{x_2})^2 \ge 0$
@@ -75,7 +114,12 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
   - Apply the n case to $x_1,\dots,x_{n-1},z$: AM is exactly z
   - $(x_1\cdots x_{n-1}z) \le z^n$ → divide by z: $x_1\cdots x_{n-1} \le z^{n-1}$ → take $(n-1)$-th root
 
-### L3 §2.4: binary conversion (loop invariant)
+
+</details>
+
+<details>
+<summary>L3 §2.4: binary conversion (loop invariant)</summary>
+
 - Loop: k++, b[k] = t mod 2, t = ⌊t/2⌋
 - Invariant: $n = 2^k t + m$, where m = the number in bits b[1..k]
 - Start: k = 0, m = 0, t = n ✓
@@ -84,12 +128,27 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
   - t odd: bit 1 adds $2^k$ to m, t → $\frac{t-1}2$ → $2^{k+1}\frac{t-1}2 + m + 2^k = 2^k t + m$ ✓
 - Exit: t = 0 → n = m ✓
 
-### Common mistake
+
+</details>
+
+<details>
+<summary>Common mistake</summary>
+
 - strengthening with Q but only proving [P∧Q] ⇒ P; you must prove [P∧Q] ⇒ [P∧Q]
 
-## 2. Asymptotics and sums (L2)
 
-### Definitions
+</details>
+
+
+</details>
+
+<details>
+<summary><b>2. Asymptotics and sums (L2)</b></summary>
+
+
+<details>
+<summary>Definitions</summary>
+
 - $g = O(f)$: ∃ c, N with $g(n) \le c f(n)$ for all n ≥ N
   - e.g. $5n^2+15 \le 16n^2$ for n ≥ 4
 - $T = \Omega(g)$: ∃ c, N with $T(n) \ge c g(n)$
@@ -98,18 +157,38 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
 - $f = \omega(g)$: $g = o(f)$
 - $f = O(g) \iff g = \Omega(f)$
 
-### Rules
+
+</details>
+
+<details>
+<summary>Rules</summary>
+
 - Allowed: constant multiple, add, multiply bounds
 - Not allowed: subtract, divide
 
-### Key theorems
+
+</details>
+
+<details>
+<summary>Key theorems</summary>
+
 - $n^c = o(a^n)$ for c > 0, a > 1
 - $(\log n)^c = o(n)$ (polylog < poly)
 
-### Ladder
+
+</details>
+
+<details>
+<summary>Ladder</summary>
+
 - $1 < \log n < (\log n)^c < n^\varepsilon < n < n\log n < n^2 < 2^n < 3^n < n! < n^n$
 
-### Sums
+
+</details>
+
+<details>
+<summary>Sums</summary>
+
 - Arithmetic
   - $\sum i = \frac{n(n+1)}2$
   - general: $\frac{n(a_1+a_n)}2$
@@ -126,26 +205,51 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
 - Integral bound (f increasing): $\sum_{i=1}^n f(i) \le \int_1^{n+1} f(x)\,dx$
 - Stirling: $n! = \sqrt{2\pi n}(n/e)^n(1+O(1/n))$ → $\log n! = \Theta(n\log n)$
 
-### Logs
+
+</details>
+
+<details>
+<summary>Logs</summary>
+
 - $\log_b a = \frac1{\log_a b}$
 - $\log_a x = \frac{\log_b x}{\log_b a}$ (base doesn't matter in O)
 - $b^{\log_b x} = x$
 - $b^{\log_a x} = x^{\log_a b}$
 
-### Complexity
+
+</details>
+
+<details>
+<summary>Complexity</summary>
+
 - Time: count major steps (comparisons, questions)
 - Space: extra storage beyond input and output
 
-## 3. Designing algorithms by induction (L3 §3, L4)
 
-### One-to-one mapping
+</details>
+
+
+</details>
+
+<details>
+<summary><b>3. Designing algorithms by induction (L3 §3, L4)</b></summary>
+
+
+<details>
+<summary>One-to-one mapping</summary>
+
 - Problem: largest S ⊆ A with f mapping S into S, one-to-one
 - Key fact: an element nothing maps to can't be in S
   - If it were, |S| = k elements map onto ≤ k−1 → not one-to-one
 - Algorithm: remove it, repeat (the reduced problem is the same problem)
 - O(n) vs $2^n$ brute force
 
-### Celebrity
+
+</details>
+
+<details>
+<summary>Celebrity</summary>
+
 - (known by all, knows nobody)
 - Trick: eliminating a non-celebrity is easy
 - Ask A "do you know B?"
@@ -155,14 +259,24 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
 - Phase 2: verify the candidate, ≤ 2(n−1) questions
 - Total ≤ 3(n−1) vs n(n−1)
 
-### Horner's rule
+
+</details>
+
+<details>
+<summary>Horner's rule</summary>
+
 - Attempt 1: drop $a_n$, compute $x^n$ from scratch → $\frac{n(n+1)}2$ mult
 - Attempt 2 (stronger hypothesis: also know $x^{n-1}$) → 2n mult
 - Attempt 3: drop $a_0$ → $p_n(x) = x\,p'_{n-1}(x) + a_0$
   - code: p = aₙ; for i = 1..n: p = x·p + a_{n−i}
   - n mult, n add
 
-### Max consecutive subsequence
+
+</details>
+
+<details>
+<summary>Max consecutive subsequence</summary>
+
 - Plain hypothesis fails: knowing only the global max doesn't tell you if xₙ extends something
 - Strengthened hypothesis: know the **global max** and the **max suffix**
 - Step with xₙ
@@ -171,15 +285,35 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
 - O(n) vs $\binom n2$
 - Example: 2, −3, 1.5, −1, 3, −2, −3, 3 → 1.5, −1, 3 = 3.5
 
-### Strengthening the hypothesis
+
+</details>
+
+<details>
+<summary>Strengthening the hypothesis</summary>
+
 - prove [P and Q](<n) ⇒ [P and Q](n), not just P(n)
 
-## 4. Recurrences (L5, L6)
 
-### Fibonacci
+</details>
+
+
+</details>
+
+<details>
+<summary><b>4. Recurrences (L5, L6)</b></summary>
+
+
+<details>
+<summary>Fibonacci</summary>
+
 - $F(n) = \frac{\varphi^n-\psi^n}{\sqrt5}$, $\varphi = \frac{1+\sqrt5}2$, $\psi = \frac{1-\sqrt5}2$
 
-### Four forms (L5)
+
+</details>
+
+<details>
+<summary>Four forms (L5)</summary>
+
 - **1.** $a_n = r\,a_{n-1}$, $a_0 = k$
   - $a_n = r^n k$
 - **2.** $a_n = Aa_{n-1} + Ba_{n-2}$
@@ -198,14 +332,24 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
     - $a_n \le 2c\frac n2\log\frac n2 + n = cn\log n - cn + n \le cn\log n$ for c ≥ 1
   - This is mergesort
 
-### Divide and conquer (L6)
+
+</details>
+
+<details>
+<summary>Divide and conquer (L6)</summary>
+
 - $T(n) = aT(n/b) + cn^k$
 - $a > b^k$ → $O(n^{\log_b a})$ (leaves dominate)
 - $a = b^k$ → $O(n^k\log n)$ (every level equal)
 - $a < b^k$ → $O(n^k)$ (root dominates)
 - Master/Akra-Bazzi generalize it; in class approximate f(n) by $cn^k$
 
-### Full history (L6)
+
+</details>
+
+<details>
+<summary>Full history (L6)</summary>
+
 - eliminate the history
 - Recipe
   - **1.** Write it for n+1 and for n
@@ -221,9 +365,19 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
   - $T(n+1) \le 2 + \frac{n+2}{n+1}T(n)$
   - Expand → $2(n+1)\left(H_{n+1} - \frac32\right) = O(n\log n)$
 
-## 5. Basic data structures and searching (L7, L8)
 
-### Structures
+</details>
+
+
+</details>
+
+<details>
+<summary><b>5. Basic data structures and searching (L7, L8)</b></summary>
+
+
+<details>
+<summary>Structures</summary>
+
 - Array: same type, fixed size, O(1) access
 - Record: mixed types, known size, O(1) access
 - Linked list
@@ -235,10 +389,20 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
 - Queue (FIFO): enqueue at tail, dequeue at head, O(1)
   - circular array: index wraps to 1 after the end
 
-### Sets vs sequences
+
+</details>
+
+<details>
+<summary>Sets vs sequences</summary>
+
 - order matters in sequences; sets have no repeats
 
-### Binary search
+
+</details>
+
+<details>
+<summary>Binary search</summary>
+
 - (sorted)
 - M = ⌈(L+R)/2⌉
   - z = x[M] → found
@@ -246,7 +410,12 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
   - else → M..R
 - O(log n); linear can win for tiny n
 
-### Cyclic min
+
+</details>
+
+<details>
+<summary>Cyclic min</summary>
+
 - Fact: for k < m
   - $x_k < x_m$ → min not in (k, m]
   - $x_k > x_m$ → min is in (k, m]
@@ -254,49 +423,104 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
   - x[M] < x[R] → L..M
   - else → M+1..R
 
-### $a_i = i$
+
+</details>
+
+<details>
+<summary>$a_i = i$</summary>
+
 - (sorted, distinct integers)
 - Distinct integers: each step down drops by ≥ 1
 - a[M] < M → everything left also has a[i] < i → go right
 - a[M] > M → go left
 
-### Unknown size (doubling)
+
+</details>
+
+<details>
+<summary>Unknown size (doubling)</summary>
+
 - Compare z to x₁, x₂, x₄, …, x_{2j} until z ≤ x_{2j}
 - Binary search in [j, 2j]
 - O(log i) total (really 2 log i) → worth it only if i = O(√n)
 
-### Interpolation
+
+</details>
+
+<details>
+<summary>Interpolation</summary>
+
 - Next guess: $L + \frac{(z - X[L])(R-L)}{X[R]-X[L]}$ (phone-book search)
 - Average O(log log n) on uniform data
 - worst Ω(n)
 
-## 6. Sorting and selection (L9, L10, L11)
 
-### In-place
+</details>
+
+
+</details>
+
+<details>
+<summary><b>6. Sorting and selection (L9, L10, L11)</b></summary>
+
+
+<details>
+<summary>In-place</summary>
+
 - = no extra array
 
-### Insertion
+
+</details>
+
+<details>
+<summary>Insertion</summary>
+
 - (induction: sort n−1, insert the n-th)
 - Comparisons ≤ $\frac{n(n-1)}2$, moves O(n²)
 - Binary search for the spot → $\sum\lfloor\log i\rfloor = \Theta(n\log n)$ comparisons, moves still O(n²)
 
-### Selection
+
+</details>
+
+<details>
+<summary>Selection</summary>
+
 - Find the max, swap it to the end, recurse
 - O(n²) comparisons, only n−1 swaps
 
-### Bubble
+
+</details>
+
+<details>
+<summary>Bubble</summary>
+
 - swap adjacent out-of-order pairs (wasteful)
 
-### Merge
+
+</details>
+
+<details>
+<summary>Merge</summary>
+
 - Merge two sorted lists: O(n+m), copy each element once into a temp array
 - Split, sort halves, merge → $T(n) = 2T(n/2) + O(n)$ → O(n log n)
 - Not in place
 
-### Bucket
+
+</details>
+
+<details>
+<summary>Bucket</summary>
+
 - values 1..m → m buckets
 - O(n+m) time, O(m) space (bad if m ≫ n)
 
-### Radix LSD
+
+</details>
+
+<details>
+<summary>Radix LSD</summary>
+
 - Group by the last digit, keep order (stable), repeat with each more significant digit
 - O(nk), k = digits
 - Example: 170, 45, 75, 90, 802, 24, 2, 66
@@ -304,12 +528,22 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
   - tens: 802, 2, 24, 45, 66, 170, 75, 90
   - hundreds: 2, 24, 45, 66, 75, 90, 170, 802
 
-### Lexicographic (MSD)
+
+</details>
+
+<details>
+<summary>Lexicographic (MSD)</summary>
+
 - Bucket by the first character, recurse in each bucket, concatenate
 - O(nk)
 - Example: cab, ab, bb, cd, a, c, cda → a, ab, bb, c, cab, cd, cda
 
-### Quicksort
+
+</details>
+
+<details>
+<summary>Quicksort</summary>
+
 - Partition invariant: pivot ≥ x_i for i < L, pivot < x_j for j > R
   - x_L ≤ pivot → L++
   - x_R > pivot → R−−
@@ -320,22 +554,47 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
 - Worst (pivot always min): $(n-1) + (n-2) + \dots$ → O(n²)
 - Random pivot, average: $T(n) = (n-1) + \frac2n\sum_{i=0}^{n-1}T(i)$ → O(n log n) (full history, §4)
 
-### Lower bound
+
+</details>
+
+<details>
+<summary>Lower bound</summary>
+
 - comparison sorting needs Ω(n log n) (information theory)
 
-### Max and min together
+
+</details>
+
+<details>
+<summary>Max and min together</summary>
+
 - Naive: (n−1) + (n−2) = 2n−3
 - Go n → n−2: compare the new pair, bigger vs Max, smaller vs Min → 3 per pair → 3n/2
 - Optimal (can't do better)
 
-### k-th smallest (selection)
+
+</details>
+
+<details>
+<summary>k-th smallest (selection)</summary>
+
 - k near 1 or n: O(kn); sorting: O(n log n)
 - Quickselect: partition, recurse into the side holding k
 - Average O(n), worst O(n²)
 
-## 7. Probability and hashing (probability slides, L11 average case, L12)
 
-### Probability
+</details>
+
+
+</details>
+
+<details>
+<summary><b>7. Probability and hashing (probability slides, L11 average case, L12)</b></summary>
+
+
+<details>
+<summary>Probability</summary>
+
 - Sample space, events = subsets
 - Axioms
   - $0 \le \Pr(A) \le 1$
@@ -353,7 +612,12 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
   - $\mathrm{Var}(X) = E[(X-E X)^2] = E[X^2] - E[X]^2$
 - Three dice: Pr(sum = 3) = 1/216
 
-### Hashing
+
+</details>
+
+<details>
+<summary>Hashing</summary>
+
 - Goal: dictionary (insert / search / delete), Θ(|K|) space, O(1) average
 - Direct addressing: slot k, fine only for a small universe
 - Hash functions
@@ -372,21 +636,41 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
   - delete: mark "deleted" (search skips it, insert reuses it)
   - O(1) average if load α = n/m is constant; rehash after many deletes
 
-## 8. Trees and priority queues (L13 trees, L14, L15)
 
-### Tree facts
+</details>
+
+
+</details>
+
+<details>
+<summary><b>8. Trees and priority queues (L13 trees, L14, L15)</b></summary>
+
+
+<details>
+<summary>Tree facts</summary>
+
 - Tree ⇔ connected & |E| = |V|−1 ⇔ acyclic & |E| = |V|−1
 - Proof of |E| = |V|−1: a leaf exists (no cycle); remove it, induct
 - Rooted: parent, child, leaf, internal, ancestor, descendant
 - Depth = root-to-node length
 - height = max depth (one node: 0, empty: −1)
 
-### Representations
+
+</details>
+
+<details>
+<summary>Representations</summary>
+
 - Explicit: parent + child pointers, or parent / first child / next sibling
 - Implicit array: children of i at 2i, 2i+1 (1-based)
 - wastes space if unbalanced
 
-### BST
+
+</details>
+
+<details>
+<summary>BST</summary>
+
 - Left subtree < node < right subtree
 - Search: compare with the root, go left or right
 - Insert: search, then attach at the leaf where it ends
@@ -396,14 +680,24 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
   - two children → predecessor p (left once, then right all the way); replace x with p, delete p (≤ 1 child)
 - All O(height): random inserts → O(log n) expected; sorted inserts → a path, Ω(n)
 
-### AVL
+
+</details>
+
+<details>
+<summary>AVL</summary>
+
 - Every node: |height(L) − height(R)| ≤ 1 → height O(log n)
 - Violated → rotate
 - all operations O(log n)
 - search ≈ log₂ n + 0.25
 - Tree sort: insert all, then n delete-mins → O(n log n), not in place
 
-### Heap (max)
+
+</details>
+
+<details>
+<summary>Heap (max)</summary>
+
 - Every key ≥ its children
 - priority queue (insert, remove-max)
 - Remove-max
@@ -416,14 +710,29 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
   - ≤ ⌈log n⌉ comparisons
 - Useless for search
 
-### Heapsort
+
+</details>
+
+<details>
+<summary>Heapsort</summary>
+
 - (in place, O(n log n) worst)
 - Build top-down: insert A[i+1] into heap A[1..i] → $\sum\lfloor\log i\rfloor = \Theta(n\log n)$
 - Repeatedly swap A[1] with the last element, shrink, sift down
 
-## 9. Graphs (L13, L17, L18, L19, L20, L21 §2)
 
-### Basics
+</details>
+
+
+</details>
+
+<details>
+<summary><b>9. Graphs (L13, L17, L18, L19, L20, L21 §2)</b></summary>
+
+
+<details>
+<summary>Basics</summary>
+
 - G = (V, E); directed = ordered pairs; simple ≤ $\binom n2$ edges
 - Induced subgraph: all edges among the chosen vertices
 - $\sum\deg v = 2|E|$ (each edge counted twice)
@@ -433,11 +742,21 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
 - Clique, independent set, complement
 - Connected components = equivalence classes of "connected"
 
-### Representation
+
+</details>
+
+<details>
+<summary>Representation</summary>
+
 - Adjacency list: O(V+E) space, edge check O(deg) → sparse graphs
 - Adjacency matrix: Θ(V²) space, edge check O(1) → dense graphs
 
-### DFS
+
+</details>
+
+<details>
+<summary>DFS</summary>
+
 - Mark v, pre-work, recurse on each unmarked neighbor, post-work
 - O(V+E) (each edge looked at twice)
 - Theorem: G connected ⇒ everything gets marked
@@ -446,24 +765,44 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
 - Main property: every non-tree edge joins an ancestor and a descendant (no cross edges)
   - Proof: v visited before u; u is v's neighbor, so u is visited before v finishes → descendant
 
-### BFS
+
+</details>
+
+<details>
+<summary>BFS</summary>
+
 - Queue; level[x] = level[w] + 1
 - O(V+E)
 - Tree path from the root = shortest path (induction on level)
 - Main property: non-tree edges join levels differing by ≤ 1
 
-### Topological sort (DAG)
+
+</details>
+
+<details>
+<summary>Topological sort (DAG)</summary>
+
 - A DAG has an in-degree-0 vertex (otherwise walk backwards forever → cycle)
 - Label it, remove it, induct
 - Implementation: in-degrees, queue of 0s, decrement out-neighbors
 - O(V+E)
 
-### Shortest paths, DAG
+
+</details>
+
+<details>
+<summary>Shortest paths, DAG</summary>
+
 - Topo order; for each vertex in order, relax its incoming edges
 - Induction: know the first n−1 in topo order → last one = min over edges in
 - O(V+E), negative edges fine
 
-### Dijkstra
+
+</details>
+
+<details>
+<summary>Dijkstra</summary>
+
 - (weights ≥ 0, greedy)
 - Hypothesis: know the k closest vertices and their distances
 - Next closest w: its shortest path only uses known vertices → min over edges (u in set, z out) of SP[u] + len(u, z)
@@ -471,7 +810,12 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
 - Heap + position array → O((V+E) log V)
 - Breaks with negative edges
 
-### Bellman-Ford
+
+</details>
+
+<details>
+<summary>Bellman-Ford</summary>
+
 - |V|−1 rounds, each relaxes every edge
 - O(VE)
 - Hypothesis: after i rounds, SP[u] ≤ shortest path using ≤ i edges
@@ -479,7 +823,12 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
 - No negative cycle → shortest paths have ≤ |V|−1 edges → done
 - Extra round still relaxes ⇒ negative cycle
 
-### Floyd-Warshall
+
+</details>
+
+<details>
+<summary>Floyd-Warshall</summary>
+
 - (all pairs)
 - for m, for x, for y: weight[x,y] = min(weight[x,y], weight[x,m] + weight[m,y])
 - O(V³)
@@ -487,7 +836,12 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
   - A best path uses $v_m$ at most once; both halves only use vertices < m
 - vs Dijkstra V times: O(VE log V), better for sparse
 
-### Prim (MST)
+
+</details>
+
+<details>
+<summary>Prim (MST)</summary>
+
 - Grow from any vertex; add the cheapest edge leaving the tree
 - Same as Dijkstra with SE[v] (cheapest edge to the tree) → O((V+E) log V)
 - Hypothesis: some optimal tree contains the first k edges
@@ -496,9 +850,19 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
   - Swap → still a tree, no more expensive, shares k+1 edges
 - Directed version is NP-complete
 
-## 10. Algorithm paradigms and hardness (L16, L21 §3, L22–L25)
 
-### Paradigms
+</details>
+
+
+</details>
+
+<details>
+<summary><b>10. Algorithm paradigms and hardness (L16, L21 §3, L22–L25)</b></summary>
+
+
+<details>
+<summary>Paradigms</summary>
+
 - Divide and conquer: split, recurse, combine → Master theorem
 - Backtracking: build candidates, abandon dead ends
 - usually exponential
@@ -506,37 +870,67 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
   - Coin counterexample: coins 25, 10, 4, make 41 → greedy 25 + 10 + 4 fails; 25 + 4·4 works
 - DP: backtracking that solves each subproblem once (store in a table)
 
-### Subset sum
+
+</details>
+
+<details>
+<summary>Subset sum</summary>
+
 - (sizes sᵢ, target k)
 - Greedy (largest first) fails: k = 13, sizes 6, 5, 4, 3 → greedy 6+5 stuck; 6+4+3 works
 - Backtracking: BF(n, k) = BF(n−1, k) OR BF(n−1, k−sₙ) → Ω(2ⁿ)
 - DP: same recurrence, n×k table → O(nk); a flag per entry recovers the subset
 
-### LCS
+
+</details>
+
+<details>
+<summary>LCS</summary>
+
 - 0 if i = 0 or j = 0
 - aᵢ = bⱼ → LCS(i−1, j−1) + 1
 - else → max(LCS(i, j−1), LCS(i−1, j))
 - O(nm) vs exponential
 
-### Independent set in a tree
+
+</details>
+
+<details>
+<summary>Independent set in a tree</summary>
+
 - leaf → 1
 - else IS(i) = max(Σ IS(children), 1 + Σ IS(grandchildren))
 - O(n)
 
-### Bin packing, First-Fit
+
+</details>
+
+<details>
+<summary>Bin packing, First-Fit</summary>
+
 - Put each item in the first bin with room, else open a new one
 - Theorem: ≤ 2·OPT + 1
   - No two bins can be ≤ half full (the later one's items would have fit earlier)
   - Pair up bins: each pair holds > 1 → $\frac{b-1}2 \le \sum x_i \le$ OPT
 
-### P vs NP
+
+</details>
+
+<details>
+<summary>P vs NP</summary>
+
 - Decision problems (YES/NO); optimization via binary search
 - P: poly time
 - EXP: $2^{\text{poly}}$
 - NP: certificate verifiable in poly time (3-coloring: check ≤ 3 colors and every edge)
 - P ⊆ NP; P = NP open
 
-### Reductions
+
+</details>
+
+<details>
+<summary>Reductions</summary>
+
 - A ≤ B: poly transform, YES ⇔ YES, output size poly
 - B in P ⇒ A in P
 - transitive
@@ -546,7 +940,12 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
   - **1.** X ∈ NP
   - **2.** known NPC problem → X
 
-### SAT
+
+</details>
+
+<details>
+<summary>SAT</summary>
+
 - CNF satisfiable? NPC (Cook)
 - backtracking O(2ⁿn)
 - **3-SAT is NPC** (from SAT), per clause with k literals
@@ -557,7 +956,12 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
     - $(x_1+x_2+y_1)(\bar y_1+x_3+y_2)\cdots(\bar y_{k-3}+x_{k-1}+x_k)$
     - xᵢ true → set y₁..y_{i−2} = 1, the rest 0
 
-### Clique is NPC
+
+</details>
+
+<details>
+<summary>Clique is NPC</summary>
+
 - (from 3-SAT)
 - In NP: check all pairs, O(|C|²)
 - Build: one column of 3 vertices per clause
@@ -567,14 +971,24 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
 - Satisfiable → pick a true literal per clause → clique of size m
 - Clique of size m → one vertex per column, set those true; no x–x̄ edge → consistent
 
-### Vertex cover is NPC
+
+</details>
+
+<details>
+<summary>Vertex cover is NPC</summary>
+
 - (from Clique)
 - In NP: check every edge, O(V+E)
 - Build the complement $\bar G$, target n − k
 - C clique in G ⇔ V∖C is a vertex cover of $\bar G$
 - O(V²) to build
 
-### More NPC problems
+
+</details>
+
+<details>
+<summary>More NPC problems</summary>
+
 - Independent set (from Clique)
 - Dominating set (from VC)
 - Hamiltonian cycle / path (from VC)
@@ -582,7 +996,12 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
 - Bin packing, knapsack, coloring
 - Handle with backtracking (exact) or approximation (poly)
 
-### Parallel (L24)
+
+</details>
+
+<details>
+<summary>Parallel (L24)</summary>
+
 - Speed-up $S(p) = T(n,1)/T(n,p)$; perfect if = p
 - k× fewer processors → k× slower (one simulates k)
 - Models: shared memory, interconnection network (distributed)
@@ -593,7 +1012,12 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
   - PR(n/2+1, m)
   - O(log n) with n processors
 
-### MapReduce (L25)
+
+</details>
+
+<details>
+<summary>MapReduce (L25)</summary>
+
 - map(val) → (key, val) pairs
 - shuffle groups by key
 - reduce(key, vals[]) → output
@@ -604,3 +1028,9 @@ Grouped into the 10 subtopics. Every lecture proof and example is broken into ne
 - multi-round
 - Combine (local pre-reduce, saves network)
 - partition (splits keys among reducers)
+
+
+</details>
+
+
+</details>
