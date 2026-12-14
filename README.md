@@ -1,5 +1,5 @@
-# CMSC351 deep compendium (memorize tonight)
-Grouped into the 10 subtopics. Every lecture proof and example is broken into nested steps. 0-based indices unless a lecture formula is 1-based.
+# CMSC351 Notes
+Generated with Opus 5.5
 
 ---
 
