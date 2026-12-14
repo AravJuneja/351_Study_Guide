@@ -1,9 +1,18 @@
 # CMSC351 Notes
 Generated with Opus 5.5
 
-**Practice finals** (Claude-generated): [A](practice_finals/final_A.pdf) ([key](practice_finals/final_A_key.md)) · [B](practice_finals/final_B.pdf) ([key](practice_finals/final_B_key.md)) · [C](practice_finals/final_C.pdf) ([key](practice_finals/final_C_key.md)) · [D](practice_finals/final_D.pdf) ([key](practice_finals/final_D_key.md)) · [E](practice_finals/final_E.pdf) ([key](practice_finals/final_E_key.md))
+> ## ⭐ Start here: [Guided walkthrough](guided_walkthrough/guided_walkthrough.pdf)
+> **103 quick-recall questions + traces covering every topic on the final**, in course order (16 pages, ~4–5 hours).
+>
+> - All 4 recurrence forms, the Master theorem and full-history recurrences
+> - Every data structure: arrays/lists, stacks/queues, hashing, BST, AVL, heaps
+> - A fill-in table for all 10 sorts (time, in place, stable, comparison-based)
+> - Traces: heap, BST delete, radix, DP tables, DFS/BFS, topological sort, Dijkstra, Prim, Bellman-Ford, Floyd-Warshall, parallel prefix
+> - NP-completeness reductions, probability, parallel algorithms and MapReduce
+>
+> 📄 [**Sheet (PDF)**](guided_walkthrough/guided_walkthrough.pdf) · 🔑 [Answer key](guided_walkthrough/guided_walkthrough_key.md)
 
-**Guided walkthrough** (103 quick-recall questions over every topic): [sheet](guided_walkthrough/guided_walkthrough.pdf) ([key](guided_walkthrough/guided_walkthrough_key.md))
+**Practice finals** (Claude-generated): [A](practice_finals/final_A.pdf) ([key](practice_finals/final_A_key.md)) · [B](practice_finals/final_B.pdf) ([key](practice_finals/final_B_key.md)) · [C](practice_finals/final_C.pdf) ([key](practice_finals/final_C_key.md)) · [D](practice_finals/final_D.pdf) ([key](practice_finals/final_D_key.md)) · [E](practice_finals/final_E.pdf) ([key](practice_finals/final_E_key.md))
 
 ---
 
